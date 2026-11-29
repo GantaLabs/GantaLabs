@@ -29,6 +29,9 @@ Currently, I'm focusing on:
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=Matplotlib&logoColor=black" />
@@ -48,8 +51,8 @@ Currently, I'm focusing on:
 ##  GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://gt-github-readme-stats.vercel.app/api?username=Gantalabs&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="170" src="https://gt-github-readme-stats.vercel.app/api/top-langs/?username=GantaLabs&theme=github_dark&hide_border=true&layout=compact&count_private=true&v2"/>
+  <img height="170" src="https://gt-github-readme-stats.vercel.app/api?username=Gantalabs&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&v2"/>
+  <img height="170" src="https://gt-github-readme-stats.vercel.app/api/top-langs/?username=GantaLabs&theme=github_dark&hide_border=true&layout=compact&count_private=true&v1"/>
 </p>
 
 <p align="center">
